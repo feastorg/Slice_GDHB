@@ -4037,7 +4037,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "35V 220uF"
+		(property "Value" "220u 35V"
 			(at 55.88 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4129,7 +4129,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "35V 220uF"
+		(property "Value" "220u 35V"
 			(at 57.15 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4629,7 +4629,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 330nF"
+		(property "Value" "330n 50V X7R"
 			(at 123.698 124.968 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5114,7 +5114,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "25V 10uF"
+		(property "Value" "10u 25V X7R"
 			(at 160.274 109.474 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5276,7 +5276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e913b688-030f-481f-b9d1-4160cef44be9")
-		(property "Reference" "C7"
+		(property "Reference" "C21"
 			(at 123.19 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5287,7 +5287,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 330nF"
+		(property "Value" "330n 50V X7R"
 			(at 123.698 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5351,7 +5351,7 @@
 		(instances
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/15afa2c0-e78e-488c-81c8-afcda5c36b80"
-					(reference "C7")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -5486,7 +5486,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 100nF"
+		(property "Value" "100n 50V X7R"
 			(at 48.26 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5587,7 +5587,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 100nF"
+		(property "Value" "100n 50V X7R"
 			(at 68.58 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5702,7 +5702,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 88.9 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5817,7 +5817,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 109.22 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5932,7 +5932,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 100nF"
+		(property "Value" "100n 50V X7R"
 			(at 129.54 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6047,7 +6047,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 149.86 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6162,7 +6162,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 170.18 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
