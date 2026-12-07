@@ -1,16 +1,84 @@
-# Gate-Driven H-Bridge Slice
+# Gate-Driven H-Bridge (GDHB)
 
-Gate-driven Discrete H-Bridge Slice for BREAD.
+GDHB drives one brushed DC motor from a discrete full bridge: four TI
+CSD18512Q5B N-channel MOSFETs switched by an Allegro A4957 gate driver,
+with the Nano setting each switch directly. It is for experiments that
+need more motor current than a driver IC carries, up to 10 A at 24 V. The
+bus E-stop gates every driver input in hardware.
 
-## Introduction
+**Board:** S, 70 × 100 mm, 4 layers · **MCU:** Arduino Nano ·
+**Generation:** G3 · details in [`slice.yaml`](slice.yaml)
 
-[Short introduction on the project.]
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_GDHB/)
 
-## Usage
+## Connections
 
-[Explain how to use the project. Include examples and screenshots if applicable.]
+J2 is a 4-position WAGO 2606-1104 terminal on the right-hand edge. Its
+labels are on the back silkscreen; top to bottom:
 
-## Ratings
+| Ref | Label on the board | What it carries |
+| --- | --- | --- |
+| J2 pin 4 | MOTOR+ | bridge output A (SA) |
+| J2 pin 3 | PWR IN | VBB, motor supply in, 24 V max |
+| J2 pin 2 | MOTOR- | bridge output B (SB) |
+| J2 pin 1 | PWR GND | PGND, motor supply return |
+
+There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Fuse the
+supply lead outside the board (see Ratings).
+
+## Nano pin map
+
+| Pin | Net | Purpose |
+| --- | --- | --- |
+| D2 | ESTOP_SNS | E-stop input, LOW = stop |
+| D3 | INT | bus INT |
+| D4 | SYNC | bus SYNC |
+| D5 | LED | WS2812B status LED |
+| D6 | BLO1 | A4957 BLO, leg B low side |
+| D9 | AHI1 | A4957 AHI, leg A high side (Timer1 OC1A) |
+| D10 | ALO1 | A4957 ALO, leg A low side (Timer1 OC1B) |
+| D11 | BHI1 | A4957 BHI, leg B high side |
+| A0 | FAULT1 | A4957 FAULT, open drain, LOW = fault |
+| A1 | RESET1 | A4957 RESET, LOW = sleep |
+| A4 / A5 | I2C_DAT / I2C_CLK | bus I2C |
+
+AHI and BHI swapped pins in November 2026 (AHI was on D11, BHI on D9), so
+Timer1's two outputs drive both switches of leg A.
+
+## Status
+
+- Built: not yet built. The silkscreen title reads
+  `BREAD Slice / Gate-Driven / H-Bridge / SLC_GDHB / R1 11-2026`.
+- Tested: no bench records yet. The 10 A check is
+  [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
+- Known issues:
+  [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
+  at 10 A),
+  [#5](https://github.com/feastorg/Slice_GDHB/issues/5) (firmware),
+  [#6](https://github.com/feastorg/Slice_GDHB/issues/6) (stale Cboot
+  note and the "A4947" sheet name),
+  [#10](https://github.com/feastorg/Slice_GDHB/issues/10) (core v1
+  follow-ups: buck values, input parts, part numbers, gate pulls and
+  silk title).
+
+## Use
+
+Firmware: none yet ([#5](https://github.com/feastorg/Slice_GDHB/issues/5)).
+A sketch must read the e-stop (D2 on a Nano) with no internal pull-up, as
+[Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
+requires of a G3 board.
+
+### E-stop
+
+Bus E_STOP (J1 pin 6) reaches a 100k pull-down (R7) through R6 (1k), so an
+open, low or unplugged line is a stop. U3 (SN74LVC1G17) buffers it to
+ESTOP_OK, and U4/U5 (SN74LVC2G08) AND each of AHI, ALO, BHI and BLO with
+ESTOP_OK before the A4957: a stop holds all four inputs low and every FET
+gate off, whatever the Nano does. The Nano reads the buffered line on D2.
+JP2 (BENCH, open by default, marked OPEN IN LOAF) pulls the line high
+through R8 (10k) for use off the Loaf; leave it open in a Loaf.
+
+### Ratings
 
 | Item | Rating |
 | --- | --- |
@@ -33,40 +101,24 @@ Gate-driven Discrete H-Bridge Slice for BREAD.
 - PGND (FET sources, bulk caps, J2.1) joins the logic GND only at NT2,
   beside U2.
 
-No firmware ships with this board yet.
-
-## Nano pin map
-
-| A4957 input | Net | Nano pin |
-| --- | --- | --- |
-| AHI (leg A high side) | AHI1 | D9 (Timer1 OC1A) |
-| ALO (leg A low side) | ALO1 | D10 (Timer1 OC1B) |
-| BHI (leg B high side) | BHI1 | D11 |
-| BLO (leg B low side) | BLO1 | D6 |
-| FAULT (open drain, low = fault) | FAULT1 | A0 |
-| RESET (low = sleep) | RESET1 | A1 |
-
-AHI and BHI swapped pins in November 2026 (AHI was on D11, BHI on D9), so
-Timer1's two outputs drive both switches of leg A.
-
-## Bill of materials
+### Bill of materials
 
 `documentation/BOM_GDHB_v0.ods` and `documentation/BREAD_Slice.csv` predate
 this revision (they list the old parts and counts) and are stale. Take the
 BOM from the schematic (KiCad: Tools > Generate BOM, or
 `kicad-cli sch export bom`); the MPN field carries the part numbers.
 
-## Design notes
+### Design notes
 
 - **C9 (VREG) is 10 uF, not 20 x CBOOT after DC bias.** The A4957
   datasheet (A4957-DS Rev. 2, "VREG Capacitor Selection", p. 10) sizes
   the VREG capacitor to limit the VREG drop when a low-side turn-on and
   a bootstrap recharge come together, and calls 20 x CBOOT "a
-  reasonable value". With CBOOT = 330 nF (C7, C8) that is 6.6 uF.
-  C9 (Murata GRM31CR71E106KA12L, 10 uF 25 V X7R 1206) keeps about 3.5 uF at 13 V on KEMET's
-  DC-bias curve for the comparable C1206C106K3RACTU (-65%), about
-  2.9 uF at VREG max (13.9 V) and -10% tolerance: 9 to 11 x CBOOT
-  (313 nF at 13 V).
+  reasonable value". With CBOOT = 330 nF (C8, C21) that is 6.6 uF.
+  C9 (Murata GRM31CR71E106KA12L, 10 uF 25 V X7R 1206) keeps about 3.5 uF
+  at 13 V on KEMET's DC-bias curve for the comparable C1206C106K3RACTU
+  (-65%), about 2.9 uF at VREG max (13.9 V) and -10% tolerance: 9 to 11 x
+  CBOOT (313 nF at 13 V).
   The drop it has to hold is one low-side gate charge plus one
   bootstrap recharge, 2 x 98 nC (CSD18512Q5B Qg max at 10 V): 56 mV
   at 3.5 uF, 68 mV at 2.9 uF. VREG is 12.65 V minimum and its
@@ -89,16 +141,3 @@ BOM from the schematic (KiCad: Tools > Generate BOM, or
   small. The datasheet calls its layout notes "only recommendations"
   and asks for each design to be tested at maximum current (p. 11):
   check the GND-PGND difference and low-side VGS ringing at 10 A.
-
-## Documentation
-
-Please refer to the [docs](/docs) for more info.
-
----
-
-<div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/Developed_by-UWO--FAST--et--al-orange" alt="Developed by UWO-FAST et al.">
-    <img src="https://img.shields.io/badge/Powered_by-Open_Source-blue" alt="Powered by Open Source">
-  </p>
-</div>
