@@ -2624,7 +2624,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "17d0d886-6f12-4020-876c-3027698f98c1")
@@ -3374,7 +3374,7 @@
 				)
 			)
 		)
-		(property "Value" "35V 220uF"
+		(property "Value" "220u 35V"
 			(at 0 6.2 0)
 			(layer "F.Fab")
 			(uuid "49a8c217-241f-4193-be15-2f005e0452cf")
@@ -4615,7 +4615,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "62ad2542-7ce1-4117-9aad-d52cfcc11e76")
@@ -4765,7 +4765,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 330nF"
+		(property "Value" "330n 50V X7R"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "cb58e136-cc0c-4e6a-b687-ded656419657")
@@ -5645,7 +5645,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "bc1839e7-086a-4a4a-99f6-d7dc1901e6be")
@@ -5795,7 +5795,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 330nF"
+		(property "Value" "330n 50V X7R"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "3767c003-21fe-4d7b-932d-a78c815c672a")
@@ -7175,7 +7175,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "398a0b19-bc2b-4641-bc68-92caf5213cda")
@@ -7815,7 +7815,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "5fb29d65-f7f0-4825-8f48-c5fbeacb8bef")
@@ -8969,7 +8969,7 @@
 				)
 			)
 		)
-		(property "Value" "25V 10uF"
+		(property "Value" "10u 25V X7R"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(uuid "c1a4a4e9-fb7e-481a-9984-2640a4532ea5")
@@ -9268,7 +9268,7 @@
 				)
 			)
 		)
-		(property "Value" "35V 220uF"
+		(property "Value" "220u 35V"
 			(at 7.140005 0.434799 90)
 			(layer "F.Fab")
 			(uuid "820a60bb-7595-41c6-b848-fe5c29f6185d")
@@ -9711,7 +9711,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "7489029f-8b3b-471d-96bd-b101bee310b1")
@@ -10847,7 +10847,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 4.7uF"
+		(property "Value" "4.7u 50V X7R"
 			(at 0 1.85 90)
 			(layer "F.Fab")
 			(uuid "4a702772-1163-431a-8f95-2a19eab1a555")
