@@ -4889,7 +4889,7 @@
 	)
 	(rectangle
 		(start 15.24 105.41)
-		(end 64.77 195.58)
+		(end 92.71 195.58)
 		(stroke
 			(width 0)
 			(type dot)
@@ -4913,7 +4913,7 @@
 	)
 	(rectangle
 		(start 39.37 17.78)
-		(end 64.77 58.42)
+		(end 92.71 58.42)
 		(stroke
 			(width 0)
 			(type dot)
@@ -5056,7 +5056,7 @@
 		(uuid "1fdd90da-358c-4591-9251-902d0c1fe9b7")
 	)
 	(junction
-		(at 55.88 80.01)
+		(at 77.47 80.01)
 		(diameter 0)
 		(color 221 133 0 1)
 		(uuid "2457fb8d-9f20-4c50-8eb9-3c991ab595d0")
@@ -5180,7 +5180,7 @@
 	)
 	(polyline
 		(pts
-			(xy 66.04 196.85) (xy 66.04 12.7)
+			(xy 93.98 196.85) (xy 93.98 12.7)
 		)
 		(stroke
 			(width 0)
@@ -5201,7 +5201,7 @@
 	)
 	(polyline
 		(pts
-			(xy 66.04 12.7) (xy 13.97 12.7)
+			(xy 93.98 12.7) (xy 13.97 12.7)
 		)
 		(stroke
 			(width 0)
@@ -5390,7 +5390,7 @@
 	)
 	(polyline
 		(pts
-			(xy 13.97 196.85) (xy 66.04 196.85)
+			(xy 13.97 196.85) (xy 93.98 196.85)
 		)
 		(stroke
 			(width 0)
@@ -5400,7 +5400,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 85.09) (xy 62.23 85.09)
+			(xy 52.07 85.09) (xy 77.47 85.09)
 		)
 		(stroke
 			(width 0.2032)
@@ -5444,7 +5444,7 @@
 	)
 	(polyline
 		(pts
-			(xy 64.77 17.78) (xy 15.24 17.78)
+			(xy 92.71 17.78) (xy 15.24 17.78)
 		)
 		(stroke
 			(width 0)
@@ -5561,7 +5561,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 69.85) (xy 55.88 80.01)
+			(xy 77.47 69.85) (xy 77.47 80.01)
 		)
 		(stroke
 			(width 0.2032)
@@ -5667,7 +5667,7 @@
 	)
 	(polyline
 		(pts
-			(xy 64.77 195.58) (xy 64.77 17.78)
+			(xy 92.71 195.58) (xy 92.71 17.78)
 		)
 		(stroke
 			(width 0)
@@ -5740,7 +5740,7 @@
 	)
 	(polyline
 		(pts
-			(xy 15.24 195.58) (xy 64.77 195.58)
+			(xy 15.24 195.58) (xy 92.71 195.58)
 		)
 		(stroke
 			(width 0)
@@ -5891,7 +5891,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 80.01) (xy 57.15 80.01)
+			(xy 77.47 80.01) (xy 57.15 80.01)
 		)
 		(stroke
 			(width 0)
@@ -7098,25 +7098,25 @@
 		(dnp no)
 		(uuid "2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(property "Reference" "C2"
-			(at 49.53 71.1136 0)
+			(at 53.34 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "100nF"
-			(at 49.53 73.6536 0)
+		(property "Value" "100n 50V X7R"
+			(at 53.34 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -7425,25 +7425,25 @@
 		(dnp no)
 		(uuid "32d4b980-678b-4a51-a970-9fff003bbb30")
 		(property "Reference" "C3"
-			(at 49.53 81.2736 0)
+			(at 53.34 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 49.53 83.8136 0)
+		(property "Value" "22u 16V X5R"
+			(at 53.34 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -7747,7 +7747,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 55.88 69.85 0)
+		(at 77.47 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7757,7 +7757,7 @@
 		(dnp no)
 		(uuid "5158ad79-96f5-447b-97c7-36e86859133c")
 		(property "Reference" "#PWR012"
-			(at 55.88 73.66 0)
+			(at 77.47 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7768,7 +7768,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 55.88 66.04 0)
+			(at 77.47 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7778,7 +7778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 69.85 0)
+			(at 77.47 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7789,7 +7789,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 69.85 0)
+			(at 77.47 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7800,7 +7800,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 55.88 69.85 0)
+			(at 77.47 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8468,25 +8468,25 @@
 		(dnp no)
 		(uuid "aa9de001-57be-438d-986c-720fcbdf25a1")
 		(property "Reference" "L1"
-			(at 50.8 76.2 0)
+			(at 53.34 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "4.7uH"
-			(at 50.8 78.74 0)
+		(property "Value" "4.7uH Isat>=1.4A"
+			(at 53.34 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_1210_3225Metric"
@@ -8712,7 +8712,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 62.23 82.55 0)
+		(at 77.47 82.55 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8723,29 +8723,29 @@
 		(dnp no)
 		(uuid "bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(property "Reference" "C4"
-			(at 59.69 81.2736 0)
+			(at 78.74 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 59.69 83.8136 0)
+		(property "Value" "22u 16V X5R"
+			(at 78.74 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 62.23 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8756,7 +8756,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8767,7 +8767,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 62.23 82.55 0)
+			(at 77.47 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9043,25 +9043,24 @@
 		(dnp no)
 		(uuid "e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(property "Reference" "C1"
-			(at 24.13 81.2737 0)
+			(at 27.94 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "22uF"
-			(at 24.13 78.7337 0)
+		(property "Value" "22u 25V X5R"
+			(at 24.765 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
