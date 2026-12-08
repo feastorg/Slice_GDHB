@@ -14,6 +14,11 @@ hardware:
     thickness: 1.6mm
   mounting:
     pattern: slice-S-v0
+  exceptions:
+  - item: zones.front_io:J2
+    reason: J2, the WAGO 2606 motor and power terminal, sits at the front edge, but its body reaches 25 mm in from that edge, past the 11.1 mm front opening
+    retire_by: the next board revision fits a terminal whose body stays inside the front opening, or places J2 there
+    issue: 10
   mcu:
     form_factor: nano
   core: v1
