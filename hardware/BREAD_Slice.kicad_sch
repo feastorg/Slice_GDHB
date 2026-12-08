@@ -9292,7 +9292,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "15afa2c0-e78e-488c-81c8-afcda5c36b80")
-		(property "Sheetname" "A4947 H-Bridge"
+		(property "Sheetname" "A4957 H-Bridge"
 			(at 115.57 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)

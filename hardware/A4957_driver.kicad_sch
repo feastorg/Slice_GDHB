@@ -2017,7 +2017,7 @@
 		)
 		(uuid "3b4b1b5b-7549-4525-8b8e-22aa20fa6dbd")
 	)
-	(text "Cboot >= 20 x Qg / Vboot\n(A4957 datasheet)\n\nQg = 98 nC max\n(CSD18512Q5B, 10 V)\nVboot ~ 12 V\n\nCboot >= 163 nF\n-> 220 nF"
+	(text "Cboot >= 20 x Qg / Vboot\n(A4957 datasheet)\n\nQg = 98 nC max\n(CSD18512Q5B, 10 V)\nVboot ~ 12 V\n\nCboot >= 163 nF\n\nDrop on charge transfer\nQg / Cboot <= 400 mV:\n220 nF: 0.445 V, fails\n330 nF: 0.297 V\n(0.347 V at DC bias, -10 %)\n\n-> 330 nF (C8, C21)"
 		(exclude_from_sim no)
 		(at 114.3 114.554 0)
 		(effects
