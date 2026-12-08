@@ -5,7 +5,7 @@
 	(uuid "e76ec524-408a-4daa-89f6-0edfdbcfb621")
 	(paper "A4")
 	(title_block
-		(title "BREAD Slice / Gate-Driven H-Bridge / SLC_GDHB / G3 r1 12-2026")
+		(title "SLC_GDHB G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)
