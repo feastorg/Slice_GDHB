@@ -3437,7 +3437,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10u 16V X5R"
 			(at 268.351 133.223 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3471,6 +3471,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 265.43 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 265.43 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3519,7 +3530,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 255.651 133.223 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3553,6 +3564,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 252.73 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 252.73 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3961,7 +3983,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "50V 10uF"
+		(property "Value" "10u 50V X5R"
 			(at 259.461 80.137 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3995,6 +4017,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 256.54 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1H106K125AC"
 			(at 256.54 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5211,7 +5244,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "16V 470nF"
+		(property "Value" "470n 50V X7R"
 			(at 267.97 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5245,6 +5278,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 265.43 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X7R1H474K125AB"
 			(at 265.43 93.98 0)
 			(hide yes)
 			(show_name no)

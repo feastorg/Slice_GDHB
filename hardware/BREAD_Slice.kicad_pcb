@@ -3179,7 +3179,7 @@
 				)
 			)
 		)
-		(property "Value" "16V 470nF"
+		(property "Value" "470n 50V X7R"
 			(at 0 1.68 90)
 			(layer "F.Fab")
 			(uuid "63690f7c-6bc5-4375-a909-f8612ad877ee")
@@ -3215,6 +3215,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X7R1H474K125AB"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f73809fc-3f5e-4564-b5c4-ffc28a914808")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/b215e1f0-5907-4346-8da2-41902916c9d9")
 		(sheetname "/A4957 H-Bridge/")
 		(sheetfile "A4957_driver.kicad_sch")
@@ -5373,7 +5385,7 @@
 				)
 			)
 		)
-		(property "Value" "50V 10uF"
+		(property "Value" "10u 50V X5R"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "382036f0-b2c6-498d-9b6d-abd2208d0fee")
@@ -5400,6 +5412,17 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a2cab3b1-3422-47ec-9a1c-f6058a18c705")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1H106K125AC"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8aff8d56-6d7b-4d68-8558-1401e6a3e566")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7341,7 +7364,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "4398834f-4e9f-4f83-a3a4-04058ef17e35")
@@ -7377,6 +7400,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "656bf917-1ed1-48e0-bf1c-f9fe8b741ec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/00000000-0000-0000-0000-00005f6bc98c")
 		(sheetname "/A4957 H-Bridge/")
 		(sheetfile "A4957_driver.kicad_sch")
@@ -7541,7 +7576,7 @@
 				)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "10u 16V X5R"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "3fa5f96f-1ccd-4c4c-9983-6143c741cb51")
@@ -7577,6 +7612,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da5095d6-dc5f-4a83-8f1d-d5931a6f16b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/00000000-0000-0000-0000-00005f6aa958")
 		(sheetname "/A4957 H-Bridge/")
 		(sheetfile "A4957_driver.kicad_sch")
@@ -9180,6 +9227,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a96296d9-3a01-430d-bced-e27fe9b1557e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/21a566a0-d29e-43b6-8853-6500c7a7249d")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -9919,6 +9977,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37f715d1-1cc6-4c46-9725-e44672b971ba")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -11421,6 +11490,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9043c851-a962-45a3-8749-7507cdecd7ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -11911,6 +11993,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37a156d7-fc54-4065-b6b6-c4a9fda04f35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/db890712-bb52-42d7-b4ce-d38ee85b8952")
@@ -13347,6 +13440,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f09bc79a-471e-4c19-8065-0caca3413203")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/733ecf16-e54f-46ed-81c8-e210ba3cad47")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -13667,6 +13771,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6ab5703-2f33-4548-8464-51d07e47f0db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/3e21c357-6bbe-46b8-8d9e-92c70556350c")
@@ -14100,6 +14215,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2bafbeac-cc9c-4540-854d-76852ec7ba59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14305,6 +14433,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "92bb2439-0de4-4aee-a189-d3aa75cf1545")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/32d4b980-678b-4a51-a970-9fff003bbb30")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14510,6 +14651,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "89971851-d3c4-443b-995a-5a6efbddfddc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14723,6 +14877,17 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81f70ba0-1849-4965-b863-b244d6c2cd72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/8d2b648e-5b92-416c-b5dc-524070e00f14")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14868,6 +15033,19 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a0e801be-8449-44d4-89f1-0a00f6b3fc4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/aa9de001-57be-438d-986c-720fcbdf25a1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -15079,6 +15257,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c3247c1-2c34-4ab0-899b-7699089f6e97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/da383d2b-27bf-4084-9ea7-15118d23b581")
