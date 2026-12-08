@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "BREAD Slice / Gate-Driven H-Bridge / SLC_GDHB / G3 r1 12-2026")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -15426,7 +15431,7 @@
 			)
 		)
 	)
-	(gr_text "BREAD Slice\nGate-Driven\nH-Bridge\nSLC_GDHB\nR1 11-2026"
+	(gr_text "BREAD Slice\nGate-Driven\nH-Bridge\nSLC_GDHB\nG3 r1 12-2026"
 		(at 121.925 108.4 270)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")
