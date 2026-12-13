@@ -658,5 +658,7 @@
       "A4957 H-Bridge"
     ]
   ],
-  "text_variables": {}
+  "text_variables": {
+    "SOURCE_STAMP": "UNSTAMPED"
+  }
 }
