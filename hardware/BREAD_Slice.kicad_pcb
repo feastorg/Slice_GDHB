@@ -5357,7 +5357,7 @@
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/0a5e5edf-8378-46e9-832b-4aef4be15ec4")
 		(sheetname "/A4957 H-Bridge/")
 		(sheetfile "A4957_driver.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.261252 -0.735)
