@@ -628,6 +628,32 @@
 				)
 			)
 		)
+		(property "MPN" "A000005"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e2c1e2b-453f-471f-b7aa-e28ea0e3aa7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99c19300-1ce2-46eb-b3cf-6a32b6842a7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Arduino*Nano*")
 		(path "/00000000-0000-0000-0000-00005fcad89b")
 		(sheetname "/")
@@ -1358,6 +1384,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f2d7a970-4bed-4044-b72c-0b31edda79a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PPTC101LGBN-RC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bc86967-a435-41a8-943a-61b86e97d33c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fad44e19-f83d-47bb-9ec4-8027e0b38ca1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2641,7 +2693,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71H104KA93%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2664,11 +2716,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71H104KA93D"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "0a739070-415b-45c5-bc9d-447a96881003")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "291e8556-ad08-4ddb-bd6e-95867f87eced")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2808,6 +2873,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dbfd4139-25ae-4bff-8c4c-6ce7ac368bd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0805W8F1002T5E"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78743f1a-b86d-4c4b-8e44-8df02ae92d0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d565f022-bae0-496f-8dd4-c3d72de2f67c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3015,6 +3106,32 @@
 				)
 			)
 		)
+		(property "MPN" "0805W8F3001T5E"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd81853a-dec5-4018-911c-c470e21a2b46")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17661"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3502bfa-c55e-4e91-b2cd-5f5b340b1518")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/233bf545-9f1c-41f1-8f12-7c12726e22a4")
 		(sheetname "/A4957 H-Bridge/")
@@ -3215,11 +3332,24 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X7R1H474K125AB"
+		(property "MPN" "CL21B474KBFNNNE"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f73809fc-3f5e-4564-b5c4-ffc28a914808")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C13967"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7628033-5c92-4be9-8979-f043e262cdba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3426,11 +3556,24 @@
 				)
 			)
 		)
-		(property "MPN" "EEH-ZA1V221P"
+		(property "MPN" "EEHZA1V221P"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5bfa98c0-7c43-4ae5-a700-6542ac84c7a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96e02dde-a417-4055-9e8f-99466386b93b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3842,7 +3985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3865,11 +4008,24 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW060310R0FKEA"
+		(property "MPN" "0603WAF100JT5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5c066c7a-64bf-4bec-a83f-fff13b1cf896")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df767042-e7c0-4d0e-8ccc-11ee8f90b876")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4022,6 +4178,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a85882f7-27b5-4e5f-a9f0-e17a57314189")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21bb35cb-a0db-48f9-aa6f-c6913d0c7472")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4494,7 +4663,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4517,11 +4686,24 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW060310R0FKEA"
+		(property "MPN" "0603WAF100JT5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "199844de-b900-4247-a76d-601fd7b3d49e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f2068e4-d9e6-4457-bb58-35f02d3a70a2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4644,7 +4826,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4667,11 +4849,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR71H475KA12L"
+		(property "MPN" "1206B475K500NT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a730ba51-355f-4fd9-881f-b7dddc98c3a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C29823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f38f6a3a-5292-4637-8b65-e4274bbea051")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4828,11 +5023,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5cbef5be-887f-4acd-983d-3a72ba92c76a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "092eab5f-8a13-4088-b677-7f54f3d04585")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4984,6 +5192,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "de36279c-bfd3-4cf0-a921-38ea108431c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9f6d963-2902-4a25-a58c-6769137770d2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5201,11 +5422,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "90ca9e45-1673-43d3-a94d-359dc036dcc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fac90feb-fd85-4087-bb62-8696142deb26")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5357,7 +5591,7 @@
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/0a5e5edf-8378-46e9-832b-4aef4be15ec4")
 		(sheetname "/A4957 H-Bridge/")
 		(sheetfile "A4957_driver.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -5555,6 +5789,32 @@
 				)
 			)
 		)
+		(property "MPN" "WS2812B-4020"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5571d8e-0e0e-4044-9d96-7149acc54009")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "911ee193-5611-4e93-acc5-4d05f8c8ad87")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/5ccc19f9-5973-4c59-b7b0-807c4913baf4")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -5741,11 +6001,24 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1H106K125AC"
+		(property "MPN" "GRM21BR61H106KE43L"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8aff8d56-6d7b-4d68-8558-1401e6a3e566")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C440198"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcf815d6-a6fc-4f1e-b1ed-b524d81b6f69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5868,7 +6141,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5891,11 +6164,24 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW060310R0FKEA"
+		(property "MPN" "0603WAF100JT5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c048a657-7a02-4d69-b330-2975fc8baffa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db9a4693-7eef-43f7-bd89-5ccd267fea5c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6052,11 +6338,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "70f0dd34-a803-432c-8d24-aa0ed73b86b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "820e03f6-d535-4cd5-80fd-5be83d504d8d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6213,11 +6512,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c0ba7524-a335-4bff-bb49-526ddcc93bc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33581718-145d-4a50-95c4-0736c408298b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6341,7 +6653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71H104KA93%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6364,11 +6676,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71H104KA93D"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8ced48d3-a0ac-4dac-9895-feed78442701")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b7391ad-3b40-4a49-917c-5e3210e1b89d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6520,6 +6845,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6e99898a-e169-4c2d-86b0-5f3a921b7d1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "004d123c-d04d-4f84-98ba-849d5e404a54")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6733,6 +7071,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "911bf12f-57c1-4d3d-ba5c-8e0878735ea5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e2ab5c0-ec9c-4c86-9361-59858607980a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7326,6 +7677,32 @@
 				)
 			)
 		)
+		(property "MPN" "2606-1104/010-000"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef89e055-6843-48d6-b0f1-baab4346af23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76fe7035-2b82-477d-879c-dc905d5b0971")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CONN4_2606-1104/010-000_WAG")
 		(path "/b5f55999-2705-4712-a013-844ad8ef078d")
 		(sheetname "/")
@@ -7871,7 +8248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71H104KA93%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7894,11 +8271,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM188R71H104KA93D"
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "51df4df9-c84d-4126-acb6-50dba9f51975")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3749f456-db67-4916-896f-5fda24f022a6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8050,6 +8440,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "656bf917-1ed1-48e0-bf1c-f9fe8b741ec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "576965d6-63ce-48ff-af2f-884d6f05c741")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8257,11 +8660,24 @@
 				)
 			)
 		)
-		(property "MPN" "C2012X5R1C106K085AC"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "da5095d6-dc5f-4a83-8f1d-d5931a6f16b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90282c92-b6f7-4ea0-a4e5-a522be7f61d1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8535,7 +8951,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8558,11 +8974,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR71H475KA12L"
+		(property "MPN" "1206B475K500NT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fbe95f06-3da3-4bd6-919f-da16e081604c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C29823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fe9926ed-571b-4e4a-afda-8306bf8c5a0f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8715,6 +9144,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "45349f6f-473d-45b0-b557-3760dcb55546")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98bbb431-24ce-4f0c-98de-9358300ebfba")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9224,6 +9666,19 @@
 				)
 			)
 		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5a3ef59-9dd3-4d61-b5de-e8997dcec702")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/15afa2c0-e78e-488c-81c8-afcda5c36b80/00000000-0000-0000-0000-00006018d46b")
 		(sheetname "/A4957 H-Bridge/")
 		(sheetfile "A4957_driver.kicad_sch")
@@ -9689,7 +10144,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71E106KA12%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9712,11 +10167,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR71E106KA12L"
+		(property "MPN" "1206B106K250CT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b1292465-6ccc-4daa-a8a1-768194182a67")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2443257"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "931144f7-ac53-4daf-a079-918d1de8c966")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9873,11 +10341,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL"
+		(property "MPN" "0805W8F1001T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a96296d9-3a01-430d-bced-e27fe9b1557e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40eeefe8-6d2e-4e2d-9a24-af47ea33da40")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10024,11 +10505,24 @@
 				)
 			)
 		)
-		(property "MPN" "EEH-ZA1V221P"
+		(property "MPN" "EEHZA1V221P"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e68d91c5-a743-47a7-a6a3-b848c5f1566c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f544b5a1-6a8b-4fc3-9297-6d312ba53d90")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10443,7 +10937,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10466,11 +10960,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR71H475KA12L"
+		(property "MPN" "1206B475K500NT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d8c665a9-b699-4d60-b623-d5081572b1f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C29823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5e7e4d4-6446-49a5-adca-9a9211312769")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10627,11 +11134,24 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "37f715d1-1cc6-4c46-9725-e44672b971ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "579d81b1-637e-4109-944c-376259130192")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10772,6 +11292,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ecaec5a2-602d-4c95-99a8-fe00582d6d7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "A4957SESTR-T"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c6a12bd-bc05-48fe-afed-5d171142690f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed070354-0f08-46c7-a93c-ae73a49cb84d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11441,7 +11987,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11464,11 +12010,24 @@
 				)
 			)
 		)
-		(property "MPN" "CRCW060310R0FKEA"
+		(property "MPN" "0603WAF100JT5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2d5cac7-a4f3-4a6b-bf7c-157627cb2ed8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C22859"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7a6cc24-d57d-446d-8c40-1d24249249d3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11591,7 +12150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11614,11 +12173,24 @@
 				)
 			)
 		)
-		(property "MPN" "GRM31CR71H475KA12L"
+		(property "MPN" "1206B475K500NT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3f4e146b-887c-47c0-bcdb-c47da6136636")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C29823"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63f1bf9e-0b48-4773-a840-37ff3b305ff5")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12137,11 +12709,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X5R1E226M160AB"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9043c851-a962-45a3-8749-7507cdecd7ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "66967961-d369-4add-9b9f-2170cbf5cca8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12362,6 +12948,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "8181a72b-1a44-440b-b174-70f104a58d73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C352973"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8936616a-26a9-40ca-92bf-8a2225febcac")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12643,7 +13243,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL"
+		(property "MPN" "0805W8F1001T5E"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12653,6 +13253,20 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "LCSC" "C17513"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a6250991-9d79-42b3-9ab8-35eb6ad13e0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/db890712-bb52-42d7-b4ce-d38ee85b8952")
@@ -12806,6 +13420,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "3082689b-69be-4a24-941d-b72bdc3abd84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C352973"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "75b543f8-adbc-49e6-8495-4e7707bca4ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13071,6 +13699,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6d09dff1-b51e-412e-a91e-0efcbe67833b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "AP63205WU-7"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e26ea8e1-79c4-4b0f-8cd2-3af7b0a86d92")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2071056"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3e23f855-658f-4f99-b299-d9da6c5333b3")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13638,7 +14294,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "SN74LVC1G17DBV"
+		(property "Value" "74LVC1G17"
 			(at 0 -2.4 180)
 			(layer "B.Fab")
 			(uuid "2c18c9d8-d4f2-467b-b6da-3ec59fad11d8")
@@ -13650,7 +14306,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+		(property "Datasheet" ""
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -13687,11 +14343,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "74LVC1G17W5-7"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2d553edc-fa3e-4428-81b9-a6aae9321949")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C151394"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "5e35a113-ab37-4ff8-90e2-d9d4406c46c1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14101,6 +14771,20 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1aa2768f-5813-4e56-b707-14f366dc33dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/733ecf16-e54f-46ed-81c8-e210ba3cad47")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14219,7 +14903,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM21BR71H104KA01%23"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -14244,7 +14928,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "GRM21BR71H104KA01L"
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 0 0 180)
 			(layer "B.Fab")
 			(hide yes)
@@ -14265,6 +14949,20 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C49678"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "add928e6-6c06-436f-983c-ecd6fccf754c")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -14435,6 +15133,20 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aef3d061-1720-437d-936e-c3946fcfdc1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/3e21c357-6bbe-46b8-8d9e-92c70556350c")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -14585,6 +15297,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "1e5b6668-2c22-4b06-8bcf-28827ea5ec4c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C224046"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "77bee609-49fb-4f7f-a936-f858fe0e0f77")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14865,11 +15591,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CC1206KRX7R9BB104"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2bafbeac-cc9c-4540-854d-76852ec7ba59")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C24497"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc5ab25d-1e87-4468-91f6-af08ed9d890a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15083,11 +15823,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X5R1C226M160AB"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "92bb2439-0de4-4aee-a189-d3aa75cf1545")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fe4b7109-dcff-4e24-b833-b5f17c660cb9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15301,11 +16055,25 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "C3216X5R1C226M160AB"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "89971851-d3c4-443b-995a-5a6efbddfddc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "617785d4-f50d-42f6-9619-230b0c1bdafb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15540,6 +16308,20 @@
 				)
 			)
 		)
+		(property "LCSC" "C49678"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "067dff36-00d6-465a-a702-94fd05efa1d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/8d2b648e-5b92-416c-b5dc-524070e00f14")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -15689,6 +16471,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "a0e801be-8449-44d4-89f1-0a00f6b3fc4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC" "C2045343"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d531f86f-c061-4e96-9a87-df60e7b34075")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15911,7 +16707,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "RC0805FR-0710KL"
+		(property "MPN" "0805W8F1002T5E"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -15921,6 +16717,20 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "LCSC" "C17414"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0e8292b7-1744-4f56-aa2b-476cdf060e3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/da383d2b-27bf-4084-9ea7-15118d23b581")
