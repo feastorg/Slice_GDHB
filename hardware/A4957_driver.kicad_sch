@@ -5557,7 +5557,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206B106K250CT"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 149.86 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5568,7 +5568,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2443257"
+		(property "LCSC" "C70462"
 			(at 149.86 106.68 0)
 			(hide yes)
 			(show_name no)
