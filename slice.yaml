@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.3 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.3'
 id: slice-gdhb
 name: Gate-Driven H-Bridge
 summary: Gate-driven discrete H-bridge motor driver using A4957 gate driver IC.
@@ -22,6 +22,10 @@ hardware:
   mcu:
     form_factor: nano
   core: v1
+  heights:
+    C5: 10.5
+    C6: 10.5
+    U2: 0.8
 interfaces:
   host:
     address_default: null
