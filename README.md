@@ -48,18 +48,18 @@ Timer1's two outputs drive both switches of leg A.
 ## Status
 
 - Built: not yet built. The silkscreen title reads
-  `BREAD Slice / Gate-Driven / H-Bridge / SLC_GDHB / R1 11-2026`.
+  `BREAD Slice / Gate-Driven / H-Bridge / SLC_GDHB / G3 r1 12-2026`.
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1.
+  U2's exposed pad has no paste opening: put paste on it by hand, then use hot air.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
 - Known issues:
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
   at 10 A),
   [#5](https://github.com/feastorg/Slice_GDHB/issues/5) (firmware),
-  [#6](https://github.com/feastorg/Slice_GDHB/issues/6) (stale Cboot
-  note and the "A4947" sheet name),
   [#10](https://github.com/feastorg/Slice_GDHB/issues/10) (core v1
-  follow-ups: buck values, input parts, part numbers, gate pulls and
-  silk title).
+  follow-ups).
 
 ## Use
 
@@ -71,7 +71,7 @@ requires of a G3 board.
 ### E-stop
 
 Bus E_STOP (J1 pin 6) reaches a 100k pull-down (R7) through R6 (1k), so an
-open, low or unplugged line is a stop. U3 (SN74LVC1G17) buffers it to
+open, low or unplugged line is a stop. U3 (74LVC1G17) buffers it to
 ESTOP_OK, and U4/U5 (SN74LVC2G08) AND each of AHI, ALO, BHI and BLO with
 ESTOP_OK before the A4957: a stop holds all four inputs low and every FET
 gate off, whatever the Nano does. The Nano reads the buffered line on D2.
