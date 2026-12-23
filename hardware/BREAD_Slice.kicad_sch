@@ -10006,7 +10006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM21BR71H104KA01%23"
+		(property "Datasheet" ""
 			(at 20.32 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10410,7 +10410,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+		(property "Datasheet" ""
 			(at 269.24 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11522,7 +11522,7 @@
 		)
 		(uuid "018a77b2-b7b3-4f12-8149-14dc33be0029")
 	)
-	(text "E_STOP high = run. Open, low or unwired: ESTOP_OK is low and U4/U5\nhold all four A4957 inputs low, so every FET is off.\nR7 is 100k, not 1M, for the SN74LVC1G17 input leakage (SCES351Y\np.6, 5 uA max). JP2 BENCH closes the line on the bench only: OPEN IN LOAF.\nD2 reads ESTOP_SNS through R9 1k; firmware cannot override the gate."
+	(text "E_STOP high = run. Open, low or unwired: ESTOP_OK is low and U4/U5\nhold all four A4957 inputs low, so every FET is off.\nR7 is 100k, not 1M, for the 74LVC1G17 input leakage (TI SCES351Y\np.6, 5 uA max). JP2 BENCH closes the line on the bench only: OPEN IN LOAF.\nD2 reads ESTOP_SNS through R9 1k; firmware cannot override the gate."
 		(exclude_from_sim no)
 		(at 228.6 61.595 0)
 		(effects

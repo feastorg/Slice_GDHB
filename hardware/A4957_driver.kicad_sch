@@ -3805,7 +3805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 88.9 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3906,7 +3906,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 88.9 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4007,7 +4007,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 88.9 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4108,7 +4108,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
+		(property "Datasheet" ""
 			(at 88.9 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -4995,7 +4995,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B334K500NT"
+		(property "MPN" "C0805C334K5RACTU"
 			(at 121.92 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5006,7 +5006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1740"
+		(property "LCSC" "hand"
 			(at 121.92 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -5535,7 +5535,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71E106KA12%23"
+		(property "Datasheet" ""
 			(at 149.86 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -5763,7 +5763,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805B334K500NT"
+		(property "MPN" "C0805C334K5RACTU"
 			(at 121.92 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5774,7 +5774,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1740"
+		(property "LCSC" "hand"
 			(at 121.92 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -5951,7 +5951,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71H104KA93%23"
+		(property "Datasheet" ""
 			(at 45.72 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6063,7 +6063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71H104KA93%23"
+		(property "Datasheet" ""
 			(at 66.04 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6189,7 +6189,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 86.36 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6315,7 +6315,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 106.68 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6441,7 +6441,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R71H104KA93%23"
+		(property "Datasheet" ""
 			(at 127.0 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6567,7 +6567,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 147.32 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -6693,7 +6693,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM31CR71H475KA12%23"
+		(property "Datasheet" ""
 			(at 167.64 172.72 0)
 			(hide yes)
 			(show_name no)

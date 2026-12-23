@@ -51,7 +51,9 @@ Timer1's two outputs drive both switches of leg A.
   `BREAD Slice / Gate-Driven / H-Bridge / SLC_GDHB / G3 r1 12-2026`.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
-  U2's exposed pad has no paste opening: put paste on it by hand, then use hot air.
+  The hand parts are A1, C5, C6, C8, C21, D1, J1, J2, Q1-Q4 and U2. For U2 and
+  Q1-Q4, put paste on every pad by hand, U2's exposed pad and the FET drain
+  tabs included, preheat the board, then use hot air.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
 - Known issues:
@@ -115,13 +117,15 @@ BOM from the schematic (KiCad: Tools > Generate BOM, or
   the VREG capacitor to limit the VREG drop when a low-side turn-on and
   a bootstrap recharge come together, and calls 20 x CBOOT "a
   reasonable value". With CBOOT = 330 nF (C8, C21) that is 6.6 uF.
-  C9 (Murata GRM31CR71E106KA12L, 10 uF 25 V X7R 1206) keeps about 3.5 uF
-  at 13 V on KEMET's DC-bias curve for the comparable C1206C106K3RACTU
+  C9 (Walsin 1206B106K250CT, 10 uF 25 V X7R 1206; I have no bias curve for
+  it) would keep about 3.5 uF at 13 V on KEMET's DC-bias curve for the
+  comparable C1206C106K3RACTU
   (-65%), about 2.9 uF at VREG max (13.9 V) and -10% tolerance: 9 to 11 x
   CBOOT (313 nF at 13 V).
   The drop it has to hold is one low-side gate charge plus one
   bootstrap recharge, 2 x 98 nC (CSD18512Q5B Qg max at 10 V): 56 mV
-  at 3.5 uF, 68 mV at 2.9 uF. VREG is 12.65 V minimum and its
+  at 3.5 uF, 68 mV at 2.9 uF, and still only 131 mV at 1.5 uF.
+  VREG is 12.65 V minimum and its
   undervoltage lockout trips at 5.85 V maximum (VREGUVOFF, p. 5), so
   the margin is over 6.7 V. Charging both bootstrap capacitors from
   0 V at once out of C9 alone (2 x 330 nF x 12 V) would pull VREG
