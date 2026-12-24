@@ -30,8 +30,9 @@ bus ground, if the motor supply shares its negative with the Loaf's supply or a
 laptop: up to 10 A, more than the bus pins carry (3 A each).
 
 **With such a shared negative, swapped wires at J2 short the supply through the
-bus ground.** Only a fuse at the supply's + is then in the path. Check the polarity
-with a meter before connecting.
+bus ground.** Only the 15 A fuse at the supply's + is then in the path, and the bus
+ground track can burn before it opens. The polarity check is what protects the
+board. Do it with a meter before connecting.
 
 ## Nano pin map
 
