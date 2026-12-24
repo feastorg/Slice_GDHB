@@ -14,14 +14,15 @@ bus E-stop gates every driver input in hardware.
 ## Connections
 
 J2 is a 4-position WAGO 2606-1104 terminal on the right-hand edge. Its
-labels are on the back silkscreen; top to bottom:
+labels are on both sides of the board; on the front the two supply pins read
+`PWR +` and `PWR -`. Top to bottom:
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J2 pin 4 | MOTOR+ | bridge output A (SA) |
-| J2 pin 3 | PWR IN | VBB, motor supply in, 24 V max |
+| J2 pin 3 | PWR IN, PWR + | VBB, motor supply in, 24 V max |
 | J2 pin 2 | MOTOR- | bridge output B (SB) |
-| J2 pin 1 | PWR GND | PGND, motor supply return |
+| J2 pin 1 | PWR GND, PWR - | PGND, motor supply return |
 
 There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Fuse the
 supply lead outside the board (see Ratings). Connect PWR GND before PWR IN and
@@ -33,6 +34,10 @@ laptop: up to 10 A, more than the bus pins carry (3 A each).
 bus ground.** Only the 15 A fuse at the supply's + is then in the path, and the bus
 ground track can burn before it opens. The polarity check is what protects the
 board. Do it with a meter before connecting.
+
+**Never plug or unplug J2 with the supply on.** The 440 uF on the board draw about
+270 A for a moment in simulation (24 V, 1 uH and 35 mohm of leads and switch). The board
+survives it, but the contact arcs. Connect first, then switch the supply on.
 
 ## Nano pin map
 
@@ -91,6 +96,26 @@ ESTOP_OK before the A4957: a stop holds all four inputs low and every FET
 gate off, whatever the Nano does. The Nano reads the buffered line on D2.
 JP2 (BENCH, open by default, marked OPEN IN LOAF) pulls the line high
 through R8 (10k) for use off the Loaf; leave it open in a Loaf.
+
+### When the Nano resets
+
+On a reset, a brown-out or a lost +5V the Nano lets go of its pins. R14-R17 (10k) then
+take the four drive lines low within 1 us, and the A4957 pulls every gate low. C25
+(1 nF) holds its RESET pin up for at least 8 us meanwhile. Without them the A4957 goes
+to sleep first and lets the gates go (A4957-DS, Table 1): in simulation the FET that
+carries the motor current then takes 0.36 ms to turn off, with 48 mJ in it at 10 A
+and 144 mJ at 30 A, a stall, which can destroy it.
+
+**Firmware must drop all four drive lines, wait at least 5 us, and only then lower
+RESET1.** Do not pull the Nano out of its socket while the motor runs. If RESET1 goes
+first, only R10-R13 (22k, gate to source) turn the FETs off: 0.08 ms at 30 A in
+simulation, 32 mJ. `hardware/sim/check.py` checks all of this from the values on the sheets. Not
+measured: a scope on Q1's gate during a reset, at low current, would settle it.
+
+R10-R13 are not lower than 22k because the A4957 has to supply them: each gate that is on
+takes 0.6 mA, from VREG or, at a high-side FET, from its 330 nF bootstrap capacitor. A
+high side that is held on is therefore recharged one or two times per millisecond, by a short
+turn-on of the low side.
 
 ### Ratings
 
@@ -165,9 +190,12 @@ BOM from the schematic (KiCad: Tools > Generate BOM, or
   the margin is over 6.7 V. Charging both bootstrap capacitors from
   0 V at once out of C9 alone (2 x 330 nF x 12 V) would pull VREG
   down 2.7 V, still about 4 V above the lockout. The regulator's
-  average load at 20 kHz with one leg switching (2 x 98 nC x 20 kHz,
-  3.9 mA) is inside the 8 mA its 12.65 V minimum is specified at
-  (p. 4).
+  average load at 20 kHz with one leg switching, with 22k at each
+  gate, is about 5 mA typical and 7 mA at worst: inside the 8 mA its
+  12.65 V minimum is specified at with more than 9 V on J2 (p. 4).
+  Below 9 V the limit is 6 mA, and 5 mA under 7.5 V, so VREG can fall
+  below 12.65 V. The FETs are specified at 4.5 V of gate drive, and
+  the lockout switches the gates off before that matters.
 - **NT2 (the only GND-PGND join) sits beside U2, not at the bulk
   capacitor's negative.** The A4957 layout notes (p. 11, first bullet,
   and Figure 2) return GND and the MOSFET sources separately to the
