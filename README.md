@@ -26,7 +26,13 @@ labels are on the back silkscreen; top to bottom:
 There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Fuse the
 supply lead outside the board (see Ratings). Connect PWR GND before PWR IN and
 disconnect it last. Without it the motor current returns through NT2 and the
-bus ground.
+bus ground, if the motor supply shares its negative with the Loaf's supply or a
+laptop: up to 10 A, more than the bus pins carry (3 A each).
+
+**With such a shared negative, swapped wires at J2 short the supply through the
+bus ground.** Only the 15 A fuse at the supply's + is then in the path, and the bus
+ground track can burn before it opens. The polarity check is what protects the
+board. Do it with a meter before connecting.
 
 ## Nano pin map
 
@@ -91,8 +97,8 @@ through R8 (10k) for use off the Loaf; leave it open in a Loaf.
 | VBB (motor supply, J2.3 to J2.1) | 7 to 24 V |
 | Logic | 5 V from the slice bus (Nano and A4957 VDD) |
 
-- **Fuse the motor supply.** An inline 15 A fuse in the VBB lead, outside
-  the board, is required. The board has no fuse, no current limit or
+- **Fuse the motor supply.** An inline 15 A fuse in the supply's + lead, at
+  the supply, is required. The board has no fuse, no current limit or
   current sense, and no reverse-polarity protection; D2 (SMCJ26A) clamps
   VBB transients only (about 35 V at 10 A, under the FETs' 40 V).
 - **8.5 A near 50 % duty** is C5's and C6's ripple rating: 2.5 A each at
