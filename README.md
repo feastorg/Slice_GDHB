@@ -114,7 +114,7 @@ measured: a scope on Q1's gate during a reset, at low current, would settle it.
 
 R10-R13 are not lower than 22k because the A4957 has to supply them: each gate that is on
 takes 0.6 mA, from VREG or, at a high-side FET, from its 330 nF bootstrap capacitor. A
-high side that is held on is therefore recharged a few times per millisecond, by a short
+high side that is held on is therefore recharged one or two times per millisecond, by a short
 turn-on of the low side.
 
 ### Ratings
@@ -190,9 +190,12 @@ BOM from the schematic (KiCad: Tools > Generate BOM, or
   the margin is over 6.7 V. Charging both bootstrap capacitors from
   0 V at once out of C9 alone (2 x 330 nF x 12 V) would pull VREG
   down 2.7 V, still about 4 V above the lockout. The regulator's
-  average load at 20 kHz with one leg switching (2 x 98 nC x 20 kHz,
-  3.9 mA) is inside the 8 mA its 12.65 V minimum is specified at
-  (p. 4).
+  average load at 20 kHz with one leg switching, with 22k at each
+  gate, is about 5 mA typical and 7 mA at worst: inside the 8 mA its
+  12.65 V minimum is specified at with more than 9 V on J2 (p. 4).
+  Below 9 V the limit is 6 mA, and 5 mA under 7.5 V, so VREG can fall
+  below 12.65 V. The FETs are specified at 4.5 V of gate drive, and
+  the lockout switches the gates off before that matters.
 - **NT2 (the only GND-PGND join) sits beside U2, not at the bulk
   capacitor's negative.** The A4957 layout notes (p. 11, first bullet,
   and Figure 2) return GND and the MOSFET sources separately to the
