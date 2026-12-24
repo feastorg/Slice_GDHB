@@ -6923,7 +6923,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "22k"
 			(at 84.074 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6967,7 +6967,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1003T5E"
+		(property "MPN" "0805W8F2202T5E"
 			(at 82.55 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -6978,7 +6978,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C149504"
+		(property "LCSC" "C17560"
 			(at 82.55 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7048,7 +7048,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "22k"
 			(at 84.074 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +7092,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1003T5E"
+		(property "MPN" "0805W8F2202T5E"
 			(at 82.55 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7103,7 +7103,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C149504"
+		(property "LCSC" "C17560"
 			(at 82.55 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7191,7 +7191,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "22k"
 			(at 84.074 125.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7235,7 +7235,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1003T5E"
+		(property "MPN" "0805W8F2202T5E"
 			(at 82.55 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7246,7 +7246,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C149504"
+		(property "LCSC" "C17560"
 			(at 82.55 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7316,7 +7316,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "22k"
 			(at 84.074 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7360,7 +7360,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F1003T5E"
+		(property "MPN" "0805W8F2202T5E"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7371,7 +7371,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C149504"
+		(property "LCSC" "C17560"
 			(at 82.55 135.89 0)
 			(hide yes)
 			(show_name no)

@@ -71,3 +71,43 @@ max = 0.5
 [[measure]]
 name = "duty_lost"   # % of the period; a shorter pulse than this gives no output
 max = 2.5
+
+# ---- the Nano lets go of its pins while a high-side FET carries current
+#
+# A4957 Table 1: RESET low leaves every gate output open, and the FET turns off through its gate
+# pull-down alone. With 100 k that is 0.36 ms in the linear region: 48 mJ at 10 A, 144 mJ at 30 A
+# (stall), where Figure 10 of SLPS624A allows about 35 A for 100 us and 6.5 A for 1 ms at 24 V and
+# a 25 C case. So the inputs have to fall first, while RESET1 still holds the driver awake.
+
+[reset]
+rpd = 25e3       # ohm in the RESET pin: 50 k typical, no limits given, so half of it
+c_low = 0.9      # C25 at -10 %
+cin = 60e-12     # F on each input line (assumed)
+delay = 160e-9   # s, the driver's 150 ns at most and the gate before it
+rup = 16.0       # ohm, driver pull-up and pull-down at 25 C, at most
+rdn = 8.0
+vreg = 12.5      # V on the bootstrap capacitor
+bod = 2.9        # V, the ATmega328P's 2.7 V brown-out level at its highest
+uvlo = 2.45      # V, the A4957's VDD lockout at its lowest
+fall = 1e3       # V/s, +5V when the supply is lost (assumed; C3, C4 and the Nano's current)
+case = [
+    ["reset_10a", 10, "reset"], ["reset_30a", 30, "reset"],  # reset button, watchdog, USB opened
+    ["fall_30a", 30, "fall"],                                # 12 V or USB lost
+    ["pull_30a", 30, "pull"],                                # A1's contact opens first, or firmware lowers RESET1 first
+]
+
+[[measure]]
+name = "energy_reset_10a"  # mJ in the FET
+max = 1.0
+
+[[measure]]
+name = "energy_reset_30a"
+max = 1.0
+
+[[measure]]
+name = "energy_fall_30a"   # with 2 ms of conduction
+max = 5.0
+
+[[measure]]
+name = "linear_pull_30a"   # us in the linear region: the second line of defence is R10-R13
+max = 100.0
