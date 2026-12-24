@@ -65,6 +65,9 @@ Timer1's two outputs drive both switches of leg A.
   tabs included, preheat the board, then use hot air.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
+- **The board does not fit under the case's lid.** J2, the WAGO 2606-1104, stands
+  24.0 mm above the board (WAGO's 3D model) and the case leaves 21.57 mm. Leave
+  the lid off until a lower terminal replaces it.
 - Known issues:
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
   at 10 A),
