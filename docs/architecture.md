@@ -7,7 +7,7 @@ description: "Hardware and firmware architecture overview."
 
 ## Hardware
 
-Gate Driver H-Bridge (GDHB) motor control slice (4-layer PCB). Uses A4957 dual full-bridge gate driver.
+Gate Driver H-Bridge (GDHB) motor control slice (4-layer PCB). One A4957 full-bridge gate driver switches four N-channel MOSFETs.
 
 ## Firmware
 

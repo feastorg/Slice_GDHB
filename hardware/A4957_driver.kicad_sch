@@ -2182,7 +2182,7 @@
 		)
 		(uuid "7540fe8c-e571-409f-a9b4-d7052e327cb1")
 	)
-	(text "RDEAD -> Rdead -> GND:\nt_DEAD ≈ 50 + 7200 / (1.2 + (200 / R_DEAD))\n		-> for R_DEAD > 3kOhms\n		-> see datasheet for curve\n\nRDEAD -> VDD: 6µs dead time\n\nRDEAD -> GND: no dead time, must be supplied by controller\n		-> i.e. logic control signals must incorporate dead time "
+	(text "Rdead1 30k: 960 ns typical, 815 ns at least\nand 1150 ns at most (A4957-DS p. 4; the only value\nwith limits). The slowest FET (98 nC, 2 ohm, through\n10 ohm and the driver's 12 ohm) takes about 700 ns\nto stop conducting: hardware/sim. Do not lower it,\nand do not raise R1-R4, without running that check.\n\nt_DEAD ≈ 50 + 7200 / (1.2 + 200 / R_DEAD) ns, R in k\nJP1 closed (RDEAD to +5V): 6 µs"
 		(exclude_from_sim no)
 		(at 199.644 148.336 0)
 		(effects
@@ -5134,7 +5134,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "3k"
+		(property "Value" "30k"
 			(at 187.96 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5178,7 +5178,7 @@
 				)
 			)
 		)
-		(property "MPN" "0805W8F3001T5E"
+		(property "MPN" "0805W8F3002T5E"
 			(at 186.69 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -5189,7 +5189,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C17661"
+		(property "LCSC" "C17621"
 			(at 186.69 143.51 0)
 			(hide yes)
 			(show_name no)

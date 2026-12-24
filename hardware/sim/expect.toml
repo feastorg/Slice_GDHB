@@ -1,0 +1,73 @@
+# What the A4957's dead time has to achieve on this board. check.py reads Rdead1 and R1-R4 from
+# the driver sheet, so a changed value is checked, not assumed.
+#
+# Sources: A4957-DS Rev. 2 (Allegro) p. 4 and p. 9; CSD18512Q5B SLPS624A (TI) table 5.1 and
+# Figures 3, 4 and 6.
+#
+# Dead time: 50 + 7200 / (1.2 + 200 / R) ns with R in kilohms. At 30 k that is 965 ns, and the
+# table guarantees 815 to 1150 ns there, at 25 C. The table has limits at 30 k only; check.py
+# scales the same ratios to any other R.
+#
+# The FET that turns off discharges through R1-R4, the driver's pull-down and its own gate
+# resistance. FET current starts near VGS = 2.4 V at 25 C and 2.05 V at 125 C (Figure 3), not at
+# the 1.6 V of VGS(th), which is a 250 uA figure.
+#
+# Without cross-conduction the supply current peaks at 14 to 16 A when a FET turns on into 10 A:
+# the load and the other FET's output charge. With 3 k in Rdead1 it peaks at 260 A in the
+# "hot" corner and 750 A in the "slow" one, so both limits below fail.
+
+[board]
+vbb = 24.0       # V, the board's limit
+current = 10.0   # A, the board's rating
+pwm = 20e3       # Hz
+loop = 5e-9      # H, supply loop from the ceramics through one leg (assumed, not measured)
+
+# off: the FET that turns off; on: the other FET of the leg, which should wait.
+# rdn, rup: driver pull-down and pull-up, ohm. rgi: the FET's own gate resistance, ohm.
+# q: gate charge against the typical 75 nC. vto, kp: transfer curve.
+
+[corner.hot]     # typical parts, FETs at 125 C, driver at 150 C
+vreg = 13.0
+off = { rdn = 9.0, rgi = 1.0, q = 1.0, vto = 2.05, kp = 240 }
+on = { rup = 18.5, rgi = 1.0, q = 1.0, vto = 2.05, kp = 240 }
+
+[corner.slow]    # the slowest FET off (98 nC, 2 ohm) against a fast one on, thresholds 0.3 V low
+vreg = 13.9
+off = { rdn = 12.0, rgi = 2.0, q = 1.31, vto = 1.75, kp = 240 }
+on = { rup = 13.0, rgi = 1.0, q = 1.0, vto = 1.75, kp = 240 }
+
+# ---- the FET model against the datasheet
+
+[[measure]]
+name = "qg_4v5"  # nC, 37 typical
+min = 34.0
+max = 40.0
+
+[[measure]]
+name = "qg_10v"  # nC, 75 typical
+min = 70.0
+max = 80.0
+
+# ---- cross-conduction at the shortest guaranteed dead time
+
+[[measure]]
+name = "peak_hot"   # A from the supply, the worse edge and current direction
+max = 20.0
+
+[[measure]]
+name = "peak_slow"
+max = 25.0
+
+[[measure]]
+name = "vgs_slow"   # V left on the FET that turns off when the other gate starts to rise:
+max = 0.85          # half the 1.75 V at which it conducts
+
+# ---- what the dead time costs, at its longest
+
+[[measure]]
+name = "diode_loss"  # W in one FET: 10 A, VSD 1.0 V max, twice a period
+max = 0.5
+
+[[measure]]
+name = "duty_lost"   # % of the period; a shorter pulse than this gives no output
+max = 2.5

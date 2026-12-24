@@ -24,7 +24,9 @@ labels are on the back silkscreen; top to bottom:
 | J2 pin 1 | PWR GND | PGND, motor supply return |
 
 There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Fuse the
-supply lead outside the board (see Ratings).
+supply lead outside the board (see Ratings). Connect PWR GND before PWR IN and
+disconnect it last. Without it the motor current returns through NT2 and the
+bus ground.
 
 ## Nano pin map
 
@@ -52,7 +54,8 @@ Timer1's two outputs drive both switches of leg A.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
   The hand parts are A1, C5, C6, C8, C21, D1, J1, J2, Q1-Q4 and U2. For U2 and
-  Q1-Q4, put paste on every pad by hand, U2's exposed pad and the FET drain
+  Q1-Q4, line up U2's dot with the dot on the board: pin 1 is the first pin
+  beside it, on the side facing C14. Put paste on every pad by hand, U2's exposed pad and the FET drain
   tabs included, preheat the board, then use hot air.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
@@ -84,14 +87,26 @@ through R8 (10k) for use off the Loaf; leave it open in a Loaf.
 
 | Item | Rating |
 | --- | --- |
-| Motor current | 10 A continuous |
-| VBB (motor supply, J2.3 to J2.1) | 24 V max |
+| Motor current, continuous | 10 A below 23 % and above 77 % duty, 8.5 A near 50 % |
+| VBB (motor supply, J2.3 to J2.1) | 7 to 24 V |
 | Logic | 5 V from the slice bus (Nano and A4957 VDD) |
 
 - **Fuse the motor supply.** An inline 15 A fuse in the VBB lead, outside
   the board, is required. The board has no fuse, no current limit or
   current sense, and no reverse-polarity protection; D2 (SMCJ26A) clamps
   VBB transients only (about 35 V at 10 A, under the FETs' 40 V).
+- **8.5 A near 50 % duty** is C5's and C6's ripple rating: 2.5 A each at
+  100 kHz, times Panasonic's 0.85 at 20 kHz, 4.25 A together. The bridge draws
+  I x sqrt(D x (1 - D)) from them, 5.0 A at 10 A and 50 %. It stands until
+  [#4](https://github.com/feastorg/Slice_GDHB/issues/4) measures their
+  temperature.
+- **A braking motor pushes current back into the supply.** Use a battery, or a
+  supply that can sink it, or an external brake resistor with its own switch.
+  A supply that cannot sink lets 10 A lift C5 and C6 from 24 V to 29 V in
+  0.22 ms. D2 then has to absorb about 300 W, which it can do for milliseconds
+  only. Ramp the duty cycle down slowly.
+- **Commands under about 2.3 % at 20 kHz do nothing.** The dead time, 0.82 to
+  1.15 us, is taken off every pulse.
 - **Use synchronous rectification.** At 10 A a body diode carrying the
   freewheel current dissipates about 4 W. Drive leg A at 20 kHz with
   complementary AHI/ALO (Timer1 OC1A/OC1B) and hold leg B static for
@@ -112,6 +127,17 @@ BOM from the schematic (KiCad: Tools > Generate BOM, or
 
 ### Design notes
 
+- **Rdead1 is 30 k: 960 ns of dead time, 815 ns at the least.** It was 3 k,
+  180 ns, and both FETs of a leg would have conducted together. A FET that
+  turns off discharges its gate through 10 ohm and the driver's 6 to 12 ohm.
+  With typical parts that takes about 250 ns cold and 350 ns hot, and about
+  700 ns with the slowest FET. In simulation at 24 V and 10 A, 180 ns gives a
+  supply peak of 50 to 70 A cold and 130 to 150 A hot with typical parts, and
+  about 600 A with the slowest. At 815 ns it is 14 to 16 A, the same as with no
+  overlap. 30 k is also the only value the A4957 datasheet gives limits for
+  (p. 4), at 25 C. The cost is up to 0.46 W more in the FET whose body diode
+  conducts. `hardware/sim/check.py` checks this from the values on the driver
+  sheet: run `python3 hardware/sim/check.py`, with `ngspice` on PATH.
 - **C9 (VREG) is 10 uF, not 20 x CBOOT after DC bias.** The A4957
   datasheet (A4957-DS Rev. 2, "VREG Capacitor Selection", p. 10) sizes
   the VREG capacitor to limit the VREG drop when a low-side turn-on and
