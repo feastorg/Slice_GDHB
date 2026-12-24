@@ -24,16 +24,16 @@ labels are on both sides of the board; on the front the two supply pins read
 | J2 pin 2 | MOTOR- | bridge output B (SB) |
 | J2 pin 1 | PWR GND, PWR - | PGND, motor supply return |
 
-There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Fuse the
-supply lead outside the board (see Ratings). Connect PWR GND before PWR IN and
-disconnect it last. Without it the motor current returns through NT2 and the
-bus ground, if the motor supply shares its negative with the Loaf's supply or a
-laptop: up to 10 A, more than the bus pins carry (3 A each).
+There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Check it with a
+meter, and fuse the + lead at the supply (see Ratings). Connect PWR GND first and
+disconnect it last.
 
-**With such a shared negative, swapped wires at J2 short the supply through the
-bus ground.** Only the 15 A fuse at the supply's + is then in the path, and the bus
-ground track can burn before it opens. The polarity check is what protects the
-board. Do it with a meter before connecting.
+**Use a motor supply whose negative is not joined to the Loaf's,** also not by a
+laptop on USB. Joined, the bus ground (3 A per pin) carries motor current even with
+correct wiring: by calculation 5.5 of 10 A with 1 m of AWG18 as minus lead, 2.5 A with
+5 mΩ. Readings on other Slices then shift while the motor runs. If you must join them,
+keep that lead short and thick. With PWR GND loose, the bus ground carries all of it.
+Swapped wires short the supply through it, and its track can burn before the fuse opens.
 
 **Never plug or unplug J2 with the supply on.** The 440 uF on the board draw about
 270 A for a moment in simulation (24 V, 1 uH and 35 mohm of leads and switch). The board
