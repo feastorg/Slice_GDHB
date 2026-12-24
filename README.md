@@ -60,8 +60,8 @@ Timer1's two outputs drive both switches of leg A.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits partly in front of D1.
   The hand parts are A1, C5, C6, C8, C21, D1, J1, J2, Q1-Q4 and U2. For U2 and
-  Q1-Q4, line up U2's dot with the dot on the board: pin 1 is the first pin
-  beside it, on the side facing C14. Put paste on every pad by hand, U2's exposed pad and the FET drain
+  Q1-Q4, line up U2's dot with the triangle on the board: it points at pin 1,
+  on the side facing C14. Put paste on every pad by hand, U2's exposed pad and the FET drain
   tabs included, preheat the board, then use hot air.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
