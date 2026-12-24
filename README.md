@@ -117,8 +117,8 @@ BOM from the schematic (KiCad: Tools > Generate BOM, or
   the VREG capacitor to limit the VREG drop when a low-side turn-on and
   a bootstrap recharge come together, and calls 20 x CBOOT "a
   reasonable value". With CBOOT = 330 nF (C8, C21) that is 6.6 uF.
-  C9 (Walsin 1206B106K250CT, 10 uF 25 V X7R 1206; I have no bias curve for
-  it) would keep about 3.5 uF at 13 V on KEMET's DC-bias curve for the
+  C9 (YAGEO CC1206KKX7R8BB106, 10 uF 25 V X7R 1206; I have no bias curve
+  for it) would keep about 3.5 uF at 13 V on KEMET's DC-bias curve for the
   comparable C1206C106K3RACTU
   (-65%), about 2.9 uF at VREG max (13.9 V) and -10% tolerance: 9 to 11 x
   CBOOT (313 nF at 13 V).

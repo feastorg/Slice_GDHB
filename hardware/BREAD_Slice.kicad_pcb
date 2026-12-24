@@ -10167,7 +10167,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206B106K250CT"
+		(property "MPN" "CC1206KKX7R8BB106"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10179,7 +10179,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2443257"
+		(property "LCSC" "C70462"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
