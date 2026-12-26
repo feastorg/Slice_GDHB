@@ -158,7 +158,7 @@ turn-on of the low side.
 - **Ramp the duty cycle (soft start).** The bridge has 440 uF of bulk
   capacitance and no inrush or current limiting.
 - **Order 1 oz copper on all four layers** (1.6 mm); the copper is sized
-  for 10 A at a 20 C rise on 1 oz.
+  for 10 A at about a 20 C rise on 1 oz (IPC-2221; 22 C at Q4's source pads).
 - PGND (FET sources, bulk caps, J2.2) joins the logic GND only at NT2,
   beside U2.
 
