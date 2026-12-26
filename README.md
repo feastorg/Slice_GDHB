@@ -31,6 +31,10 @@ it for these wires, 30.5 mm wide and up to 11.0 mm above the board. CE1 to CE4
 (`KMLib_Mechanical:Cable_Exit_W7.0mm`, no pads, not in the BOM or the position files)
 mark where the wires of pins 4 to 1 cross the panel.
 
+**To release a wire,** switch the motor supply off, then take the front panel off: the
+release slots sit above the notch, behind the panel. The notch is open at the bottom,
+so the panel goes back on over the fitted wires.
+
 There is no reverse-polarity protection: pin 3 is +, pin 2 is −. Check it with a
 meter, and fuse the + lead at the supply (see Ratings). Connect PWR GND first and
 disconnect it last.
