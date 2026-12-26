@@ -13,18 +13,19 @@ bus E-stop gates every driver input in hardware.
 
 ## Connections
 
-J2 is a 4-position WAGO 2606-1104 terminal on the right-hand edge. Its
-labels are on both sides of the board; on the front the two supply pins read
-`PWR +` and `PWR -`. Top to bottom:
+J2 is a 4-position push-in terminal, Phoenix Contact 1719215 (SPT 5/ 4-H-7,5-ZB), on
+the right-hand edge. It stands 19.6 ±0.2 mm above the board, and the case leaves
+21.57 mm. Its labels are on both sides of the board; on the front the two supply pins
+read `PWR +` and `PWR -`. Top to bottom:
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J2 pin 4 | MOTOR+ | bridge output A (SA) |
 | J2 pin 3 | PWR IN, PWR + | VBB, motor supply in, 24 V max |
-| J2 pin 2 | MOTOR- | bridge output B (SB) |
-| J2 pin 1 | PWR GND, PWR - | PGND, motor supply return |
+| J2 pin 2 | PWR GND, PWR - | PGND, motor supply return |
+| J2 pin 1 | MOTOR- | bridge output B (SB) |
 
-There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Check it with a
+There is no reverse-polarity protection: pin 3 is +, pin 2 is −. Check it with a
 meter, and fuse the + lead at the supply (see Ratings). Connect PWR GND first and
 disconnect it last.
 
@@ -68,11 +69,10 @@ Timer1's two outputs drive both switches of leg A.
   Q1-Q4, line up U2's dot with the triangle on the board: it points at pin 1,
   on the side facing C14. Put paste on every pad by hand, U2's exposed pad and the FET drain
   tabs included, preheat the board, then use hot air.
+  Trim J2's pins after soldering: they come about 3.0 mm through the board, and the
+  case has 3.23 mm under it.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
-- **The board does not fit under the case's lid.** J2, the WAGO 2606-1104, stands
-  24.0 mm above the board (WAGO's 3D model) and the case leaves 21.57 mm. Leave
-  the lid off until a lower terminal replaces it.
 - Known issues:
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
   at 10 A),
@@ -126,7 +126,7 @@ turn-on of the low side.
 | Item | Rating |
 | --- | --- |
 | Motor current, continuous | 10 A below 23 % and above 77 % duty, 8.5 A near 50 % |
-| VBB (motor supply, J2.3 to J2.1) | 7 to 24 V |
+| VBB (motor supply, J2.3 to J2.2) | 7 to 24 V |
 | Logic | 5 V from the slice bus (Nano and A4957 VDD) |
 
 - **Fuse the motor supply.** An inline 15 A fuse in the supply's + lead, at
@@ -153,7 +153,7 @@ turn-on of the low side.
   capacitance and no inrush or current limiting.
 - **Order 1 oz copper on all four layers** (1.6 mm); the copper is sized
   for 10 A at a 20 C rise on 1 oz.
-- PGND (FET sources, bulk caps, J2.1) joins the logic GND only at NT2,
+- PGND (FET sources, bulk caps, J2.2) joins the logic GND only at NT2,
   beside U2.
 
 ### Bill of materials
