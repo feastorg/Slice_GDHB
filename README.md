@@ -25,6 +25,12 @@ read `PWR +` and `PWR -`. Top to bottom:
 | J2 pin 2 | PWR GND, PWR - | PGND, motor supply return |
 | J2 pin 1 | MOTOR- | bridge output B (SB) |
 
+The entries are 6.9 mm above the board at their centre and take a wire up to 6.9 mm
+over its insulation. The panel's wire slot ends at 7.3 mm, so the case has a notch over
+it for these wires, 30.5 mm wide and up to 11.0 mm above the board. CE1 to CE4
+(`KMLib_Mechanical:Cable_Exit_W7.0mm`, no pads, not in the BOM or the position files)
+mark where the wires of pins 4 to 1 cross the panel.
+
 There is no reverse-polarity protection: pin 3 is +, pin 2 is −. Check it with a
 meter, and fuse the + lead at the supply (see Ratings). Connect PWR GND first and
 disconnect it last.
@@ -69,7 +75,7 @@ Timer1's two outputs drive both switches of leg A.
   Q1-Q4, line up U2's dot with the triangle on the board: it points at pin 1,
   on the side facing C14. Put paste on every pad by hand, U2's exposed pad and the FET drain
   tabs included, preheat the board, then use hot air.
-  Trim J2's pins after soldering: they come about 3.0 mm through the board, and the
+  Trim J2's pins after soldering: they come 3.0 ±0.2 mm through the board, and the
   case has 3.23 mm under it.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
