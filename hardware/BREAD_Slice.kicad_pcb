@@ -18670,7 +18670,7 @@
 		)
 	)
 	(gr_text "MOTOR-"
-		(at 161.7 85.9 90)
+		(at 161.7 86.4 90)
 		(layer "F.SilkS")
 		(uuid "075a51f0-17d2-56ba-9df6-ba884528b06e")
 		(effects
