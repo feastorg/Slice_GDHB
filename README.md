@@ -13,18 +13,29 @@ bus E-stop gates every driver input in hardware.
 
 ## Connections
 
-J2 is a 4-position WAGO 2606-1104 terminal on the right-hand edge. Its
-labels are on both sides of the board; on the front the two supply pins read
-`PWR +` and `PWR -`. Top to bottom:
+J2 is a 4-position push-in terminal, Phoenix Contact 1719215 (SPT 5/ 4-H-7,5-ZB), on
+the right-hand edge. It stands 19.6 ±0.2 mm above the board, and the case leaves
+21.57 mm. Its labels are on both sides of the board; on the front the two supply pins
+read `PWR +` and `PWR -`. Top to bottom:
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
 | J2 pin 4 | MOTOR+ | bridge output A (SA) |
 | J2 pin 3 | PWR IN, PWR + | VBB, motor supply in, 24 V max |
-| J2 pin 2 | MOTOR- | bridge output B (SB) |
-| J2 pin 1 | PWR GND, PWR - | PGND, motor supply return |
+| J2 pin 2 | PWR GND, PWR - | PGND, motor supply return |
+| J2 pin 1 | MOTOR- | bridge output B (SB) |
 
-There is no reverse-polarity protection: pin 3 is +, pin 1 is −. Check it with a
+The entries are 6.9 mm above the board at their centre and take a wire up to 6.9 mm
+over its insulation. The panel's wire slot ends at 7.3 mm, so the case has a notch over
+it for these wires, 30.5 mm wide and up to 11.0 mm above the board. CE1 to CE4
+(`KMLib_Mechanical:Cable_Exit_W7.0mm`, no pads, not in the BOM or the position files)
+mark where the wires of pins 4 to 1 cross the panel.
+
+**To release a wire,** switch the motor supply off, then take the front panel off: the
+release slots sit above the notch, behind the panel. The notch is open at the bottom,
+so the panel goes back on over the fitted wires.
+
+There is no reverse-polarity protection: pin 3 is +, pin 2 is −. Check it with a
 meter, and fuse the + lead at the supply (see Ratings). Connect PWR GND first and
 disconnect it last.
 
@@ -68,11 +79,10 @@ Timer1's two outputs drive both switches of leg A.
   Q1-Q4, line up U2's dot with the triangle on the board: it points at pin 1,
   on the side facing C14. Put paste on every pad by hand, U2's exposed pad and the FET drain
   tabs included, preheat the board, then use hot air.
+  Trim J2's pins after soldering: they come 3.0 ±0.2 mm through the board, and the
+  case has 3.23 mm under it.
 - Tested: no bench records yet. The 10 A check is
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
-- **The board does not fit under the case's lid.** J2, the WAGO 2606-1104, stands
-  24.0 mm above the board (WAGO's 3D model) and the case leaves 21.57 mm. Leave
-  the lid off until a lower terminal replaces it.
 - Known issues:
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
   at 10 A),
@@ -126,7 +136,7 @@ turn-on of the low side.
 | Item | Rating |
 | --- | --- |
 | Motor current, continuous | 10 A below 23 % and above 77 % duty, 8.5 A near 50 % |
-| VBB (motor supply, J2.3 to J2.1) | 7 to 24 V |
+| VBB (motor supply, J2.3 to J2.2) | 7 to 24 V |
 | Logic | 5 V from the slice bus (Nano and A4957 VDD) |
 
 - **Fuse the motor supply.** An inline 15 A fuse in the supply's + lead, at
@@ -152,8 +162,8 @@ turn-on of the low side.
 - **Ramp the duty cycle (soft start).** The bridge has 440 uF of bulk
   capacitance and no inrush or current limiting.
 - **Order 1 oz copper on all four layers** (1.6 mm); the copper is sized
-  for 10 A at a 20 C rise on 1 oz.
-- PGND (FET sources, bulk caps, J2.1) joins the logic GND only at NT2,
+  for 10 A at about a 20 C rise on 1 oz (IPC-2221; 22 C at Q4's source pads).
+- PGND (FET sources, bulk caps, J2.2) joins the logic GND only at NT2,
   beside U2.
 
 ### Bill of materials

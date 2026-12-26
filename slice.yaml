@@ -16,15 +16,32 @@ hardware:
     pattern: slice-S-v0
   exceptions:
   - item: zones.front_io:J2
-    reason: J2, the WAGO 2606 motor and power terminal, sits at the front edge, but its body reaches 25 mm in from that edge, past the 11.1 mm front opening
+    reason: J2, the Phoenix SPT 5 motor and power terminal, sits at the front edge, but its body reaches 24.7 mm in from that edge, past the 11.1 mm front opening
     retire_by: the next board revision fits a terminal whose body stays inside the front opening, or places J2 there
     issue: 10
+  - item: zones.front_edge:CE1
+    reason: CE1 marks where the wire of J2 pin 4 leaves through the front panel, above the wire slot; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE2
+    reason: CE2 marks where the wire of J2 pin 3 leaves through the front panel, above the wire slot; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE3
+    reason: CE3 marks where the wire of J2 pin 2 leaves through the front panel, above the wire slot; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
+  - item: zones.front_edge:CE4
+    reason: CE4 marks where the wire of J2 pin 1 leaves through the front panel, above the wire slot; the case notches the panel over it
+    issue: https://github.com/feastorg/bread-mechanical/issues/27
   mcu:
     form_factor: nano
   core: v1
   heights:
     C5: 10.5
     C6: 10.5
+    J2: 19.8
+    CE1: 10.5
+    CE2: 10.5
+    CE3: 10.5
+    CE4: 10.5
     U2: 0.8
 interfaces:
   host:
