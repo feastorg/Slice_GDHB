@@ -92,8 +92,11 @@ Timer1's two outputs drive both switches of leg A.
 
 ## Use
 
-Firmware: none yet ([#5](https://github.com/feastorg/Slice_GDHB/issues/5)).
-A sketch must read the e-stop (D2 on a Nano) with no internal pull-up, as
+Firmware: `firmware/` holds a sketch for the bench, not a product
+([#5](https://github.com/feastorg/Slice_GDHB/issues/5)). It runs the bridge up to 50 % in both
+directions, on single characters from the serial monitor (`x`: everything off), for steps 10 to 15 of
+[Testing](docs/testing.md). It has not run on hardware.
+Any other sketch must read the e-stop (D2 on a Nano) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
 

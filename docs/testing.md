@@ -6,9 +6,8 @@ description: "First power-up and results."
 # Testing
 
 The board is not built, so nothing has been measured. If a step fails, switch off, do what it says, and
-repeat it before you go on. **There is no sketch yet**
-([#5](https://github.com/feastorg/Slice_GDHB/issues/5)). Steps 1 to 9 need none. Step 10 says what a test
-sketch must do before you go further. Step 15 needs a Loaf with its e-stop chain, which takes its own 5 V: a
+repeat it before you go on. Steps 1 to 9 need no sketch. Steps 10 to 15 use the one in `firmware/`, and step 10
+says what it must do before you go further. Step 15 needs a Loaf with its e-stop chain, which takes its own 5 V: a
 Pi, or a third output at 5.0 V, limit 20 mA.
 
 - **You need** two bench supplies, 12 V and 5 A or more, with current limits and output switches: **A** for
@@ -107,50 +106,79 @@ The wires do here what the Nano will do later. Keep them away from the GND holes
 
 ## Functions with a sketch
 
-10. **The test sketch must do this,** and nothing goes on J2 until it does:
-    - At the start D6, D9, D10 and D11 LOW, then A1 HIGH. In a stop or a fault the four go LOW, and A1 stays
-      HIGH for at least 5 µs longer.
+The sketch in [`firmware/`](../firmware/) is for the bench. It has not run on a board yet. From the repo's root,
+`pio run -d firmware -t upload` builds it and loads it. Then `pio device monitor -d firmware` shows what it
+prints, at 115200 baud, and sends each character you type. Opening the monitor usually resets the Nano: the
+bridge is then off. Closing the monitor does not stop the motor: type `x` first.
+
+| Type | What it does |
+| --- | --- |
+| `f`, `r` | the bridge on at 0 %, forward (MOTOR+ is plus) or reverse. It does this only from off or 0 %, so ramp down with `0` before you change the direction |
+| `0`, `2`, `5` | ramps to 0, 25 or 50 %. Does nothing before `f` or `r` |
+| `x` | everything off, at any time. A motor coasts. Let it stand still before the next `f` or `r`, which brake it |
+| `HANG` | hangs the sketch, to test the watchdog |
+
+Every second, and after each command, it prints one line, here at 25 % in reverse:
+
+```text
+D2=1 A0=1 A1=1 D6=0 D9=75% D11=1 motor=-25%
+```
+
+At the end it adds `STOP` in a stop, and `FAULT` after a fault, until the next `f` or `r`. While the line
+shows A0=0, `f` and `r` do nothing: press the Nano's reset button. The LED is blue for the first second, then red
+in a stop, amber after a fault, else green. Red wins over amber. On the desk, with the Nano alone, any values are
+right: only the line has to come. In the board on USB alone, without the stop lead, it shows D2=0, A0=0, A1=1, the
+rest 0 and `off`, and `STOP FAULT`; red is right.
+
+10. **The sketch does this,** and no motor goes on J2 until you have seen it:
+    - At the start D6, D9, D10 and D11 are LOW, then A1 goes HIGH and stays HIGH. In a stop or a fault the four
+      go LOW.
     - D2 is the stop, LOW = stop, **without** the internal pull-up. After a stop, a fault (A0 LOW) or a
-      reset nothing runs until a new command comes.
-    - D9 and D10 complementary at 20 kHz (Timer1), with D6 and D11 held: one HIGH, the other LOW. **In
+      reset nothing runs until a new `f` or `r`. What you typed before it was over does not count.
+    - D9 and D10 are complementary at 20 kHz (Timer1), with D6 and D11 held: one HIGH, the other LOW. **In
       reverse (D11 HIGH) the motor gets 100 % minus D9's duty**, so standstill is D9 at 100 %. The sketch
       turns that round, so that 0 % means standstill in both directions.
     - The hardware watchdog runs, 250 ms. Timer1 keeps the PWM going when a sketch hangs: without the
-      watchdog only the stop lead or B stops the motor. One test command hangs the sketch on purpose.
+      watchdog only the stop lead or B stops the motor.
     - The duty goes up **and down** by a ramp, 5 s for the full range. The direction changes only at 0.
 
-    B off. Clip the stop lead, closed, from the Nano's 5V pin to J1 pin 6, with everything off. RESET and A7
-    beside 5V do no harm; GND is two pins away. Switch A on, then USB. With the oscilloscope: the four pins
-    are LOW after the start and after a reset, A1 is HIGH, and at 50 % D9 shows 20 kHz. If not: change the
-    sketch.
+    B off, and nothing on J2. Clip the stop lead, closed, from the Nano's 5V pin to J1 pin 6, with everything
+    off. RESET and A7 beside 5V do no harm; GND is two pins away. Switch A on, then USB. With the oscilloscope:
+    the four pins are LOW after the start and after a reset, and A1 is HIGH. Without B the driver reports a
+    fault: the LED is amber, the line ends in `FAULT`, and `f` and `5` do nothing.
+    - Switch off. B back on J2, minus first, polarity checked, 12 V, **limit 0.1 A**, nothing on MOTOR+ and
+      MOTOR-. Switch on, close the stop lead: green, no `FAULT`. After `f` and `5` D9 shows 20 kHz and 50 %, D6 is HIGH and D11 LOW.
+      After `x`, `r` and `2` D9 shows 75 %, D11 is HIGH and D6 LOW. If not: change the sketch.
+    - `FAULT` with B on: B came on after A. Press the Nano's reset button. If it stays, back to step 5.
 11. **PWM on a resistor.** Switch off. 47 Ω from MOTOR+ to MOTOR-. B back on J2, minus first, polarity
     checked, 12 V, limit 0.5 A. Switch on, close the stop lead.
-    - At 0 % the meter shows 0 V, 0.3 V at most, **in both directions**. At 25 % it shows 2.5 to 3.0 V, at
-      50 % 5.5 to 6.0 V (calculated; the dead time takes a little), and A0 stays HIGH. The other direction
-      shows the same with a minus, at 25 % too.
+    - `f`: the meter shows 0 V, 0.3 V at most. `2`: 2.5 to 3.0 V. `5`: 5.5 to 6.0 V (calculated; the dead
+      time takes a little). A0 stays HIGH. Then `0`, wait until it is back at 0 V, and `r`: 0 V again, and
+      `2` and `5` show the same with a minus.
     - If 25 % reads about 9 V in reverse: the sketch does not turn the duty round, and a motor would start
       at almost full speed. Change it, and connect no motor before it is right.
 12. **The stop with the sketch.** Switch on, close the stop lead. At 50 %, open it: 0 V at once. Close it
-    and wait 10 s: **it stays at 0 V** until a new command. Press the Nano's reset button at 50 %: 0 V, and
-    it stays there. Send the command that hangs the sketch at 50 %: 0 V within a second, and it stays there.
-    If the voltage comes back by itself, or stays: change the sketch, and connect no motor.
+    and wait 10 s: **it stays at 0 V** until a new `f` or `r`. Press the Nano's reset button at 50 %:
+    0 V, and it stays there. Type `HANG` at 50 %: 0 V within a second, and it stays there. If the voltage
+    comes back by itself, or stays: change the sketch, and connect no motor.
 13. **A motor.** Switch off, and take the 47 Ω off. Clamp the motor, nothing on its shaft, and connect it to
     MOTOR+ and MOTOR-. Clip a 47 Ω across B's two wires at the supply's end instead, and leave it there: B
     cannot take back what a braking motor returns, and C5 and C6 alone take only 0.1 J between 12 and 24 V
     (calculated). Oscilloscope on PWR IN, B's limit 2 A.
     - Switch on with the stop lead **open**, then close it: the motor stands still. If it moves: B off.
-    - Ramp to 20 %, then 50 %: it turns, and B stays below its limit (the 47 Ω alone takes 0.26 A). Ramp
-      down to 0 and watch PWR IN: it stays under 15 V, my own limit. Above that: use a slower ramp. The same
-      from standstill the other way.
+    - `f`, then `2` and `5`: it turns, and B stays below its limit (the 47 Ω alone takes 0.26 A). Ramp
+      down with `0` and watch PWR IN: it stays under 15 V, my own limit. Above that: B off, then a slower
+      ramp (`RAMP_US` in the sketch). The same with `r`, once it stands still.
 14. **Stop the motor.** At 50 %, open the stop lead: it coasts to a halt, as all four FETs are off. Close
     it: it stays still. At 50 % again, take USB out: it keeps turning, as A feeds the Nano. Now A off: it
-    coasts. A on again: it stays still. If it ever starts by itself: B off, and do not use the sketch.
+    coasts. A on again: it stays still. With `x` a motor coasts, as after a stop. If it ever starts by itself:
+    B off, and do not use the sketch.
 15. **On a Loaf** with its
     [e-stop](https://github.com/feastorg/Loaf_x004/blob/main/docs/controller-wiring/index.md#e-stop) wired
     and no other Slice in it. Switch off, and take A's wires and the stop lead off. JP2 is open. B stays on
     J2, and its minus goes nowhere else: joined to the Loaf's, the bus ground carries motor current. Seat
     the Slice with the Loaf off and its stop pressed. **B on, then the Loaf on:** the motor stands still.
-    The other way round the driver keeps a fault (step 5). Release the stop: still. Command 20 %, press the
+    The other way round the driver keeps a fault (step 5). Release the stop: still. USB in, `f`, `2`, press the
     stop: it coasts. Release it: it stays still. If it turns with the stop pressed: B off, and look at JP2.
     In both cases B off, USB out, Loaf off.
 
