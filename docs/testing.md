@@ -167,8 +167,9 @@ and the stop lead, open, as in step 6.
     B's wires off J2. Set B to 24.0 V on the meter, limit 0.3 A, output off. Never above 25 V: D2 starts to
     conduct at about 29 V and burns. The two 47 Ω **in series** from MOTOR+ to MOTOR-. B back on J2, minus
     first. Switch on, stop lead open: 0 V. C9 reads 12.6 to 13.9 V, as at 12 V. Close the lead: 23.4 to 24.2
-    V, and B shows 0.24 to 0.29 A. Open it: 0 V at once. Five minutes, then switch off, take everything off,
-    and set B back to 12 V before anything else is connected.
+    V, and B shows 0.24 to 0.29 A. Open it: 0 V at once. Five minutes, then switch off (to empty C5 and C6,
+    take one of the two 47 Ω off MOTOR+ and MOTOR- once B is off), take everything off, and set B back to 12
+    V before anything else is connected.
     - B at its limit, or C9 outside: B off, and check D2, C13 and U2's joints.
 
 **If you have an electronic load** for 70 W or more, it can replace the 2 Ω in step 16. Connect it with
