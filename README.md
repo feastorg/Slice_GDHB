@@ -81,8 +81,8 @@ Timer1's two outputs drive both switches of leg A.
   tabs included, preheat the board, then use hot air.
   Trim J2's pins after soldering: they come 3.0 ±0.2 mm through the board, and the
   case has 3.23 mm under it.
-- Tested: no bench records yet. The 10 A check is
-  [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
+- Tested: no bench records yet. Do the [first power-up](docs/testing.md) before you connect a
+  motor. The 10 A check is [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
 - Known issues:
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
   at 10 A),
