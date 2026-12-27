@@ -178,9 +178,7 @@ turn-on of the low side.
 
 ### Bill of materials
 
-`documentation/BOM_GDHB_v0.ods` and `documentation/BREAD_Slice.csv` predate
-this revision (they list the old parts and counts) and are stale. Take the
-BOM from the schematic (KiCad: Tools > Generate BOM, or
+Take the BOM from the schematic (KiCad: Tools > Generate BOM, or
 `kicad-cli sch export bom`); the MPN field carries the part numbers.
 
 ### Design notes
