@@ -81,8 +81,8 @@ Timer1's two outputs drive both switches of leg A.
   tabs included, preheat the board, then use hot air.
   Trim J2's pins after soldering: they come 3.0 ±0.2 mm through the board, and the
   case has 3.23 mm under it.
-- Tested: no bench records yet. The 10 A check is
-  [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
+- Tested: no bench records yet. Do the [first power-up](docs/testing.md) before you connect a
+  motor. The 10 A check is [#4](https://github.com/feastorg/Slice_GDHB/issues/4).
 - Known issues:
   [#4](https://github.com/feastorg/Slice_GDHB/issues/4) (bench check
   at 10 A),
@@ -108,6 +108,8 @@ open, low or unplugged line is a stop. U3 (74LVC1G17) buffers it to
 ESTOP_OK, and U4/U5 (SN74LVC2G08) AND each of AHI, ALO, BHI and BLO with
 ESTOP_OK before the A4957: a stop holds all four inputs low and every FET
 gate off, whatever the Nano does. The Nano reads the buffered line on D2.
+**The hardware does not remember a stop:** when the line goes high again, the bridge goes on at
+once with whatever its inputs say. The sketch must hold all four low until a new command comes.
 JP2 (BENCH, open by default, marked OPEN IN LOAF) pulls the line high
 through R8 (10k) for use off the Loaf; leave it open in a Loaf.
 
@@ -158,7 +160,12 @@ turn-on of the low side.
 - **Use synchronous rectification.** At 10 A a body diode carrying the
   freewheel current dissipates about 4 W. Drive leg A at 20 kHz with
   complementary AHI/ALO (Timer1 OC1A/OC1B) and hold leg B static for
-  direction.
+  direction. **In reverse (BHI high) the motor gets 100 % minus AHI's duty:** standstill is AHI at
+  100 %, and a sketch that only swaps BHI and BLO at 0 % starts the motor at full speed.
+- **Run the hardware watchdog.** Timer1 keeps the PWM going when a sketch hangs.
+- **FAULT stays LOW when J2's supply comes after +5V.** The A4957 keeps that undervoltage fault until
+  one of its inputs rises or RESET goes low (A4957-DS, Table 2): switch J2's supply on first, or pulse
+  RESET1 with all four inputs low.
 - **Ramp the duty cycle (soft start).** The bridge has 440 uF of bulk
   capacitance and no inrush or current limiting.
 - **Order 1 oz copper on all four layers** (1.6 mm); the copper is sized
